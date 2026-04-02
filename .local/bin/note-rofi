@@ -1,0 +1,10 @@
+#!/bin/bash
+
+NOTE_DIR="$HOME/.note"
+
+selected=$(ls "$NOTE_DIR" | rofi -dmenu -p "Notes")
+
+[ -z "$selected" ] && exit
+
+mousepad "$NOTE_DIR/$selected"
+

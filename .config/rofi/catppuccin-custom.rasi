@@ -1,0 +1,101 @@
+/* ===============================
+   Catppuccin Custom Rofi Theme
+   =============================== */
+
+* {
+    bg: #1e1e2e;
+    bg-alt: #313244;
+    fg: #cdd6f4;
+    fg-disabled: #6c7086;
+
+    primary: #89b4fa;
+    secondary: #a6e3a1;
+    alert: #f38ba8;
+    accent: #f9e2af;
+
+    font: "JetBrainsMono Nerd Font 11";
+}
+
+window {
+    location: center;
+    width: 600px;
+
+    background-color: @bg;
+    border-radius: 12px;
+    border: 0px;
+    padding: 20px;
+}
+
+mainbox {
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+prompt {
+    text-color: @primary;
+    background-color: transparent;
+}
+
+entry {
+    text-color: @fg;
+    background-color: transparent;
+}
+
+listview {
+    background-color: transparent;
+    spacing: 6px;
+    scrollbar: false;
+}
+
+element {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @bg-alt;
+    text-color: @primary;
+}
+
+element selected.active {
+    background-color: @secondary;
+    text-color: @bg;
+}
+
+element selected.urgent {
+    background-color: @alert;
+    text-color: @bg;
+}
+
+element-icon {
+    size: 24px;
+    margin: 0px 10px 0px 0px;
+}
+
+mode-switcher {
+    spacing: 10px;
+}
+
+button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background-color: @bg-alt;
+    text-color: @fg;
+}
+
+button selected {
+    background-color: @primary;
+    text-color: @bg;
+}

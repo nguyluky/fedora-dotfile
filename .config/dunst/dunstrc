@@ -1,0 +1,66 @@
+[global]
+monitor = 0
+follow = mouse
+
+width = 320
+height = 100
+
+origin = bottom-center
+offset = 0x40
+
+scale = 0
+notification_limit = 5
+
+progress_bar = true
+progress_bar_height = 6
+progress_bar_frame_width = 0
+progress_bar_min_width = 120
+progress_bar_max_width = 300
+
+indicate_hidden = yes
+transparency = 0
+separator_height = 2
+separator_color = "#d8dee9ff"
+padding = 12
+horizontal_padding = 12
+text_icon_padding = 10
+
+frame_width = 1
+frame_color = "#0b0e11ff"
+corner_radius = 4
+
+font = JetBrainsMono Nerd Font 10
+
+markup = full
+format = "<span foreground='#d8dee9ff'><b>%s</b></span>\n%b"
+
+alignment = left
+vertical_alignment = center
+icon_position = left
+min_icon_size = 32
+max_icon_size = 48
+icon_theme = Papirus-Light
+enable_recursive_icon_lookup = true
+
+progress_bar_background = "#1a2026ff"
+progress_bar_foreground = "#8ca1a5ff"
+
+mouse_left_click = close_current
+mouse_middle_click = do_action
+mouse_right_click = close_all
+
+[urgency_low]
+background = "#1a2026ff"
+foreground = "#d8dee9ff"
+timeout = 4
+
+[urgency_normal]
+background = "#1a2026ff"
+foreground = "#d8dee9ff"
+timeout = 6
+
+[urgency_critical]
+background = "#ff56acff"
+foreground = "#ffffffff"
+frame_color = "#ffffffff"
+timeout = 0

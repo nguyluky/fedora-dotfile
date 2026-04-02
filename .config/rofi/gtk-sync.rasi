@@ -1,0 +1,88 @@
+* {
+    /* === Base Colors === */
+    bg: #1a2026ff;
+    bg-alt: #1a2026ff;
+    bg-selected: #8ca1a5ff;
+    bg-active: #1a2026ff;
+    bg-hover: #1a2026ff;
+
+    fg: #d8dee9ff;
+    fg-alt: #d8dee9ff;
+    fg-selected: #ffffffff;
+
+    /* === Border Colors === */
+    border: #0b0e11ff;
+    border-active: #0b0e11ff;
+    border-alt: #0b0e11ff;
+
+    /* === Button Colors === */
+    button-bg: #262f38ff;
+    button-bg-hover: #262f38ff;
+    button-bg-active: #262f38ff;
+    button-fg: #d8dee9ff;
+    button-border: #0b0e11ff;
+
+    /* === Menu Colors === */
+    menu-bg: #161b20ff;
+    menu-fg: #d8dee9ff;
+    menu-border: #0b0e11ff;
+
+    /* === List Item Colors === */
+    item-bg: #00000000;
+    item-bg-hover: #00000000;
+    item-bg-selected: #8ca1a5ff;
+    item-fg: #d8dee9ff;
+    item-fg-selected: #ffffffff;
+
+    /* === Text Colors === */
+    text-normal: #d8dee9ff;
+    text-link: #5e81acff;
+    text-dim: #d8dee9ff;
+
+    /* === Special Styles - Error & Destructive === */
+    error: #ff3d9fff;
+    error-fg: #ffffffff;
+    error-border: #ffffffff;
+    
+    destructive: #ff56acff;
+    destructive-fg: #ffffffff;
+    destructive-border: #ffffffff;
+
+    /* === Special Styles - Success & Suggested === */
+    success: #262f38ff;
+    success-fg: #d8dee9ff;
+    success-border: #0b0e11ff;
+    
+    suggested: #79b4b7ff;
+    suggested-fg: #ffffffff;
+    suggested-border: #ffffffff;
+
+    /* === Special Styles - Warning === */
+    warning: #e65b66ff;
+    warning-fg: #ffffffff;
+    warning-border: #ffffffff;
+
+    /* === Special Styles - Accent === */
+    accent: #262f38ff;
+    accent-fg: #d8dee9ff;
+    accent-border: #0b0e11ff;
+
+    /* === Border Radius === */
+    window-radius: 0px;
+    button-radius: 4px;
+    menu-radius: 5px;
+    item-radius: 5px;
+
+    /* === Border Width === */
+    window-border-width: 0px;
+    button-border-width: 0px;
+    menu-border-width: 0px;
+    item-border-width: 0px;
+
+    /* === Legacy Support === */
+    selected: #8ca1a5ff;
+    selected-fg: #ffffffff;
+    urgent: #ff3d9fff;
+
+    
+}

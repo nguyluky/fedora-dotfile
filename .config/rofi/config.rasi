@@ -1,0 +1,175 @@
+configuration {
+    show-icons: true;
+}
+
+@import "~/.config/rofi/gtk-sync.rasi"
+
+/* ====== WINDOW ====== */
+window {
+    location: south west;
+    x-offset: 5px;
+    y-offset: -30px;
+
+    transparency: "real";
+    background-color: @bg;
+    text-color: @fg;
+    border: @window-border-width;
+    border-color: @border;
+    border-radius: @window-radius;
+    padding: 12px;
+    width: 600px;
+}
+
+/* ====== MAIN CONTAINER ====== */
+mainbox {
+    background-color: transparent;
+    spacing: 10px;
+}
+
+/* ====== INPUT BAR ====== */
+inputbar {
+    background-color: @button-bg;
+    text-color: @fg;
+    border: @button-border-width;
+    border-color: @button-border;
+    border-radius: @button-radius;
+    padding: 8px 12px;
+}
+
+prompt {
+    background-color: transparent;
+    text-color: @text-link;
+    font: "JetBrains Mono Bold 11";
+}
+
+entry {
+    background-color: transparent;
+    text-color: @text-normal;
+    placeholder-color: @text-dim;
+}
+
+/* ====== LIST VIEW ====== */
+listview {
+    border: @menu-border-width;
+    border-color: @menu-border;
+    border-radius: @menu-radius;
+    spacing: 4px;
+    scrollbar: true;
+    padding: 6px;
+    lines: 8;
+}
+
+/* ====== ELEMENT (List Items) ====== */
+element {
+    background-color: @item-bg;
+    text-color: @item-fg;
+    border-radius: @item-radius;
+    padding: 8px;
+    spacing: 8px;
+}
+
+element normal.normal {
+    background-color: @item-bg;
+    text-color: @item-fg;
+}
+
+element normal.active {
+    background-color: @suggested;
+    text-color: @suggested-fg;
+    border: @item-border-width;
+    border-color: @suggested-border;
+}
+
+element normal.urgent {
+    background-color: @error;
+    text-color: @error-fg;
+    border: @item-border-width;
+    border-color: @error-border;
+}
+
+element alternate.normal {
+    background-color: @bg-alt;
+    text-color: @item-fg;
+}
+
+element alternate.active {
+    background-color: @suggested;
+    text-color: @suggested-fg;
+    border: @item-border-width;
+    border-color: @suggested-border;
+}
+
+element alternate.urgent {
+    background-color: @destructive;
+    text-color: @destructive-fg;
+    border: @item-border-width;
+    border-color: @destructive-border;
+}
+
+element selected.normal {
+    background-color: @item-bg-selected;
+    text-color: @accent-fg;
+    border: @item-border-width;
+    border-color: @accent-border;
+}
+
+element selected.active {
+    background-color: @success;
+    text-color: @success-fg;
+    border: @item-border-width;
+    border-color: @success-border;
+}
+
+element selected.urgent {
+    background-color: @error;
+    text-color: @error-fg;
+    border: @item-border-width;
+    border-color: @error-border;
+}
+
+/* ====== ELEMENT COMPONENTS ====== */
+element-icon {
+    background-color: transparent;
+    size: 1.2em;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+
+/* ====== MESSAGE ====== */
+message {
+    background-color: @bg-alt;
+    border: @menu-border-width;
+    border-color: @border-alt;
+    border-radius: @menu-radius;
+    padding: 10px;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: @text-dim;
+}
+
+/* ====== MODE SWITCHER ====== */
+mode-switcher {
+    background-color: transparent;
+    spacing: 6px;
+}
+
+button {
+    background-color: @button-bg;
+    text-color: @button-fg;
+    border: @button-border-width;
+    border-color: @button-border;
+    border-radius: @button-radius;
+    padding: 6px 12px;
+}
+
+button selected {
+    background-color: @item-bg-selected;
+    text-color: @item-fg-selected;
+    border-color: @border-active;
+}

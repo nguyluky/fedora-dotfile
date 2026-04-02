@@ -1,0 +1,78 @@
+## dev pak
+- git
+- cmake 
+- extra-cmake-modules 
+- gcc-c++ 
+- golang 
+- gettext
+- autoconf
+- automake 
+- cairo-devel 
+- fontconfig 
+- gcc 
+- libev-devel 
+- libjpeg-turbo-devel 
+- libXinerama 
+- libxkbcommon-devel 
+- libxkbcommon-x11-devel 
+- libXrandr pam-devel 
+- pkgconf 
+- xcb-util-image-devel 
+- xcb-util-xrm-devel
+- giflib-devel
+- xdpyinfo 
+- xrandr
+- xrdb
+- xset
+- xwinwrap
+
+
+## app:
+- kitty : terminal
+- nvim  : code editer
+- rofi  : app laucher
+- picom : compositor
+- blueman-applet
+- install nvim and config file
+- fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt fcitx5-devel fcitx5-qt-devel fcitx5-gtk-devel
+
+  * install fcitx5-bamboo from github
+   ```sh
+   git clone https://github.com/fcitx/fcitx5-bamboo.git
+   cd fcitx5-bamboo
+
+   # Build
+   mkdir build && cd build
+   cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+   make
+
+   # Install
+   sudo make install
+   ```
+  * add to env: `/etc/environment`
+   ```
+   GTK_IM_MODULE=fcitx
+   QT_IM_MODULE=fcitx
+   XMODIFIERS=@im=fcitx
+   INPUT_METHOD=fcitx
+   SDL_IM_MODULE=fcitx
+   ```
+  * use im-chooser/im-settings to change input method
+
+
+## config
+cat /etc/X11/xorg.conf.d/30-touchpad.conf
+Section "InputClass"
+    Identifier "Dell Touchpad"
+    Driver "libinput"
+    MatchIsTouchpad "on"
+    Option "Tapping" "on"
+    Option "NaturalScrolling" "true"
+    Option "ScrollMethod" "twofinger"
+    Option "HorizontalScrolling" "true"
+    Option "ClickMethod" "clickfinger"
+EndSection
+
+
+## font
+JetBrains
